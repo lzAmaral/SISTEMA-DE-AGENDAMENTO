@@ -1,3 +1,4 @@
+-- Active: 1765678227471@@127.0.0.1@5432@miniagendamento
 CREATE TABLE tb_agendamentos (
     id SERIAL PRIMARY KEY,
     titulo VARCHAR(120) NOT NULL,
